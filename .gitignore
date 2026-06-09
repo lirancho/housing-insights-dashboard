@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# course material kept local only
+02 - linear_regression.ipynb
+Solution -Part A.ipynb
+New מסמך טקסט.txt
